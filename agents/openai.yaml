@@ -1,0 +1,7 @@
+interface:
+  display_name: "Finance Review"
+  short_description: "Review asset structure, insurance fit, and claim paths"
+  default_prompt: "使用 $finance-review 做一次个人财务结构轻量评估。请先确认本次范围：投资结构、已有保单适配、理赔路径，或投资和保险合并简评；按资料充分性、已知事实、主要判断、下一步行动输出 Markdown 报告，并避免具体产品推荐或买卖/退保指令。"
+
+policy:
+  allow_implicit_invocation: true
